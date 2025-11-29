@@ -9,6 +9,8 @@
   },
   "dependencies": {
     "next": "16.0.5",
+    "paginationjs": "^2.6.0",
+    "primer-pagination": "^2.0.0",
     "react": "19.2.0",
     "react-dom": "19.2.0"
   },
